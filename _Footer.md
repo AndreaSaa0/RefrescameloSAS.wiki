@@ -50,3 +50,6 @@
 5. **Clase SeguridadAcceso**
    - **Atributos:** usuario, contraseña, permisos
    - **Métodos:** autenticarUsuario(), autorizarAcceso()
+
+
+
