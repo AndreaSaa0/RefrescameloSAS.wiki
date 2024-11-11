@@ -32,7 +32,7 @@
 # Listado de Clases, Atributos y Métodos
 
 1. **Clase Empleado**
-   - **Atributos:** id, nombre, apellido, cargo, área, turno, uniforme, etc.
+   - **Atributos:** id, nombre, apellido, cargo, área, turno, uniforme
    - **Métodos:** asignarRol(), actualizarDatos(), registrarAcceso()
 
 2. **Clase Rol**
