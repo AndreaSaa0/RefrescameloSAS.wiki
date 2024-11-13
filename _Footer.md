@@ -53,4 +53,5 @@
 
 
 
-![Captura de pantalla 2024-11-10 191504](https://github.com/user-attachments/assets/75d1df86-582e-4786-a1d6-fb603eb6cd35)
+<img width="604" alt="UML GRUPO 1" src="https://github.com/user-attachments/assets/9a33ac3b-fc38-4151-8607-437c9681bff0">
+
